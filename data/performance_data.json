@@ -1,0 +1,210 @@
+[
+  {
+    "employee": "Valentina Bradley",
+    "Collaboration & Communication": 4.0,
+    "Initiative & Problem Solving": 4.0,
+    "Leadership & Influence": 4.0,
+    "Consistency & Reliability": 4.0,
+    "Overall": 4.0
+  },
+  {
+    "employee": "Richard Galvan",
+    "Collaboration & Communication": 3.5,
+    "Initiative & Problem Solving": 3.0,
+    "Leadership & Influence": 3.5,
+    "Consistency & Reliability": 3.0,
+    "Overall": 3.3
+  },
+  {
+    "employee": "Dallas Adams",
+    "Collaboration & Communication": 4.2,
+    "Initiative & Problem Solving": 4.0,
+    "Leadership & Influence": 4.5,
+    "Consistency & Reliability": 4.3,
+    "Overall": 4.3
+  },
+  {
+    "employee": "Hudson Tang",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": 2.9
+  },
+  {
+    "employee": "Belle Hines",
+    "Collaboration & Communication": 4.0,
+    "Initiative & Problem Solving": 4.2,
+    "Leadership & Influence": 4.3,
+    "Consistency & Reliability": 4.1,
+    "Overall": 4.2
+  },
+  {
+    "employee": "Uriel Haley",
+    "Collaboration & Communication": 4.0,
+    "Initiative & Problem Solving": 4.0,
+    "Leadership & Influence": 4.0,
+    "Consistency & Reliability": 4.0,
+    "Overall": 4.0
+  },
+  {
+    "employee": "Addilynn Floyd",
+    "Collaboration & Communication": 3.0,
+    "Initiative & Problem Solving": 3.0,
+    "Leadership & Influence": 2.5,
+    "Consistency & Reliability": 3.0,
+    "Overall": 3.0
+  },
+  {
+    "employee": "Pierce Acosta",
+    "Collaboration & Communication": 3.0,
+    "Initiative & Problem Solving": 3.0,
+    "Leadership & Influence": 3.0,
+    "Consistency & Reliability": 3.0,
+    "Overall": 3.0
+  },
+  {
+    "employee": "Kaia Ray",
+    "Collaboration & Communication": 2.5,
+    "Initiative & Problem Solving": 2.0,
+    "Leadership & Influence": 2.0,
+    "Consistency & Reliability": 2.5,
+    "Overall": 2.0
+  },
+  {
+    "employee": "Arlo Hayes",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Iris Donaldson",
+    "Collaboration & Communication": 3.0,
+    "Initiative & Problem Solving": 3.0,
+    "Leadership & Influence": 3.0,
+    "Consistency & Reliability": 3.0,
+    "Overall": 3.0
+  },
+  {
+    "employee": "Canaan Hunt",
+    "Collaboration & Communication": 2.0,
+    "Initiative & Problem Solving": 3.5,
+    "Leadership & Influence": 1.5,
+    "Consistency & Reliability": 2.0,
+    "Overall": 2.5
+  },
+  {
+    "employee": "Genevieve Blackburn",
+    "Collaboration & Communication": 4.5,
+    "Initiative & Problem Solving": 4.7,
+    "Leadership & Influence": 4.8,
+    "Consistency & Reliability": 4.6,
+    "Overall": 4.7
+  },
+  {
+    "employee": "Zahir Holt",
+    "Collaboration & Communication": 1.0,
+    "Initiative & Problem Solving": 1.5,
+    "Leadership & Influence": 1.0,
+    "Consistency & Reliability": 1.0,
+    "Overall": 1.1
+  },
+  {
+    "employee": "Adelynn Patton",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Moises Estrada",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": 3.0,
+    "Overall": 3.0
+  },
+  {
+    "employee": "Sawyer Ponce",
+    "Collaboration & Communication": 3.5,
+    "Initiative & Problem Solving": 3.0,
+    "Leadership & Influence": 3.0,
+    "Consistency & Reliability": 3.5,
+    "Overall": 3.5
+  },
+  {
+    "employee": "Langston Conley",
+    "Collaboration & Communication": 3.0,
+    "Initiative & Problem Solving": 3.0,
+    "Leadership & Influence": 2.5,
+    "Consistency & Reliability": 3.0,
+    "Overall": 2.9
+  },
+  {
+    "employee": "Salem Todd",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Baylor Meadows",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": 3.5
+  },
+  {
+    "employee": "Pearl Kerr",
+    "Collaboration & Communication": 2.5,
+    "Initiative & Problem Solving": 2.0,
+    "Leadership & Influence": 2.0,
+    "Consistency & Reliability": 3.0,
+    "Overall": 2.5
+  },
+  {
+    "employee": "Louie Patterson",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Kaylee Reed",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Easton O'Donnell",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Bellamy Jenkins",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  },
+  {
+    "employee": "Declan Underwood",
+    "Collaboration & Communication": null,
+    "Initiative & Problem Solving": null,
+    "Leadership & Influence": null,
+    "Consistency & Reliability": null,
+    "Overall": null
+  }
+]

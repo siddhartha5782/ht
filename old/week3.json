@@ -1,0 +1,1136 @@
+{
+  "organization": {
+    "name": "NexTech Innovations",
+    "total_members": 26,
+    "date_range": "November 15-21, 2025",
+    "week_summary": "Week 3 escalated with major production incidents, interpersonal conflicts, performance issues leading to difficult conversations, and critical project failures requiring executive intervention."
+  },
+  "week_3_entries": [
+    {
+      "content": "CRITICAL: Compliance dashboard deployment failed catastrophically. Data corruption in production database. Rolling back immediately. All hands needed - this is affecting live customer data.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T08:15:00-07:00",
+        "tags": ["critical", "incident", "production"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "What happened?! Deployment checklist was approved by QA. How did database migration scripts get deployed without proper testing? This is unacceptable - we have a compliance failure on a COMPLIANCE product!",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T08:45:00-07:00",
+        "tags": ["critical", "leadership", "incident"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Migration scripts tested in staging but production database had different schema version. Zahir was supposed to verify schema alignment last week but he was out sick. This is on me for not double-checking.",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T09:30:00-07:00",
+        "tags": ["incident", "accountability", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "I verified the deployment checklist but it didn't include production schema validation. That wasn't in the testing scope provided to QA. We tested what we were asked to test.",
+      "metadata": {
+        "source": "slack",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T10:00:00-07:00",
+        "tags": ["incident", "defensive", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "I was sick for 3 days and came back at limited capacity. Told Dallas I couldn't handle critical path items. Don't understand why schema validation wasn't reassigned to someone else.",
+      "metadata": {
+        "source": "email",
+        "user": "Zahir Holt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T10:30:00-07:00",
+        "tags": ["incident", "communication", "defensive"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Everyone stop pointing fingers. Rollback complete, data restored from backup. Lost 2 hours of customer data. Incident post-mortem scheduled for 2pm. Process failures across the board here.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T11:00:00-07:00",
+        "tags": ["leadership", "incident", "resolution"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Analytics platform also having issues. Multiple beta users reporting data discrepancies in their dashboards. Canaan investigating but says the data pipeline is 'complex' and will take time to debug.",
+      "metadata": {
+        "source": "jira",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-15T12:00:00-07:00",
+        "tags": ["bug", "quality", "issue"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Tension building between FE and BE teams. Richard mentioned in standup that backend APIs keep changing without notice. Pierce frustrated about having to rework integrations constantly.",
+      "metadata": {
+        "source": "slack",
+        "user": "Addilynn Floyd",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-15T13:15:00-07:00",
+        "tags": ["conflict", "communication", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Post-mortem findings: 1) Task reassignment process failed 2) Deployment checklist inadequate 3) Staging/prod parity not validated 4) Communication breakdown during illness. Multiple system failures, not one person's fault.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T14:00:00-07:00",
+        "tags": ["incident", "leadership", "process"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "FE team is NOT getting API changes without notice. We've been documenting everything in Confluence and posting in #api-changes channel. Maybe if frontend actually read the documentation...",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-15T15:30:00-07:00",
+        "tags": ["conflict", "defensive", "communication"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Canaan - that's incredibly dismissive. We're in different time zones dealing with urgent issues. Documentation buried in Confluence isn't effective communication for breaking changes. We need better process.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-15T15:45:00-07:00",
+        "tags": ["conflict", "leadership", "communication"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI moderation false positives spiking. User complaints up 300%. Langston says it's because production data shifted again but Sawyer thinks it's a bug in the retraining pipeline. They're not agreeing on root cause.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-15T16:00:00-07:00",
+        "tags": ["issue", "conflict", "machine-learning"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Data pipeline bug found. Race condition in event processing causing duplicate records and incorrect aggregations. This explains the dashboard discrepancies. Fix will require architecture change - 3 day effort minimum.",
+      "metadata": {
+        "source": "jira",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-15T17:00:00-07:00",
+        "tags": ["bug", "backend", "architecture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This is a disaster. Monday: compliance failure. Now: analytics data corruption. Multiple teams in conflict. Emergency leadership meeting tomorrow morning. We need to stabilize before things get worse.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-15T18:00:00-07:00",
+        "tags": ["critical", "leadership", "crisis"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Checking in with team members individually. Morale is terrible. Canaan feeling attacked by FE team. Zahir feeling blamed for deployment failure. Belle defensive about QA processes. Several people considering leaving.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-15T19:00:00-07:00",
+        "tags": ["hr", "morale", "crisis"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Leadership meeting: Immediate actions - 1) All deployments frozen until process review 2) Dallas and Richard to resolve FE/BE communication 3) Hudson to fix AI false positives 4) Mandatory team reset meeting Wednesday.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-16T08:00:00-07:00",
+        "tags": ["leadership", "crisis", "decision"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Hudson Tang"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "It's data drift, not a bug. Production traffic patterns are completely different from training data. Sawyer keeps insisting it's code but all tests pass. We need to retrain with current data distribution.",
+      "metadata": {
+        "source": "email",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-16T09:00:00-07:00",
+        "tags": ["conflict", "machine-learning", "investigation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Langston - I found a bug in the feature preprocessing that's been there since last deployment. Tests pass because test data goes through same broken pipeline. This isn't data drift, it's our mistake.",
+      "metadata": {
+        "source": "slack",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-16T09:30:00-07:00",
+        "tags": ["conflict", "machine-learning", "bug"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Arlo missed standup again. Third time this week. When I messaged him he said he's 'overwhelmed and needs space'. Iris says he's been disengaged since the accessibility incident. Concerned about his performance.",
+      "metadata": {
+        "source": "email",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-16T10:00:00-07:00",
+        "tags": ["performance", "concern", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Working on data pipeline fix but Moises isn't responding to requests for help. He's supposed to be supporting this but I haven't heard from him in 24 hours. Can't do this alone.",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-16T11:30:00-07:00",
+        "tags": ["communication", "concern", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Beta users are threatening to leave. Got 5 emails today about data integrity concerns. Our reputation is being destroyed. Need immediate fix for analytics platform or we'll lose all beta participants.",
+      "metadata": {
+        "source": "email",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-16T13:00:00-07:00",
+        "tags": ["critical", "customer", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Moises has been dealing with personal issues - his father was hospitalized. He told me Friday but I forgot to communicate it to the team. This is on me. Canaan - I'll help with the pipeline fix directly.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-16T14:00:00-07:00",
+        "tags": ["communication", "leadership", "personal"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Both of you are right. Sawyer - good catch on the preprocessing bug. Langston - data drift is also real. We have TWO problems. Fix the bug first, then retrain. Stop arguing and work together.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-16T14:30:00-07:00",
+        "tags": ["leadership", "conflict-resolution", "machine-learning"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Meeting with Arlo. He's burned out and feeling like he can't meet expectations. The accessibility criticism hit him hard. Considering taking leave or possibly leaving the company. Working with Uriel on support plan.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-16T16:00:00-07:00",
+        "tags": ["hr", "performance", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration consultant gave feedback: our network architecture is 'fundamentally flawed' for cloud deployment. Recommends complete redesign. This could delay migration by 6-8 weeks. I'm devastated.",
+      "metadata": {
+        "source": "slack",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-16T17:00:00-07:00",
+        "tags": ["delay", "architecture", "crisis"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This company is falling apart. Production failures, team conflicts, people burning out, major delays. We need to pause everything, fix our processes, and rebuild team trust. Current path is unsustainable.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-16T18:00:00-07:00",
+        "tags": ["leadership", "crisis", "decision"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Preprocessing bug fixed and deployed. False positive rate dropped from 6.8% back to 1.4%. Pearl validated the fix. Langston - sorry for being stubborn. You were right about drift too. I'll start on retraining.",
+      "metadata": {
+        "source": "slack",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-17T09:00:00-07:00",
+        "tags": ["bug-fix", "machine-learning", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Data pipeline architectural fix implemented overnight with Dallas's help. Running comprehensive tests now. Adelynn helping validate data integrity. Should have fix deployed by EOD.",
+      "metadata": {
+        "source": "email",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-17T10:00:00-07:00",
+        "tags": ["bug-fix", "backend", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard re-deployment plan ready. New checklist includes 47 validation steps. Declan and Bellamy will verify each one. Not taking any chances this time. Deployment scheduled for next Monday.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-17T11:00:00-07:00",
+        "tags": ["planning", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia has been carrying extra load while Arlo is struggling. She's doing great but I'm worried about burning her out too. Pierce and Addilynn also picking up slack. Need to address Arlo situation soon.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-17T13:00:00-07:00",
+        "tags": ["workload", "concern", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "API change notification process implemented. All breaking changes now require 48-hour advance notice in dedicated Slack channel with @mentions. Changes must be reviewed in weekly sync. Should prevent FE/BE conflicts.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-17T14:00:00-07:00",
+        "tags": ["process", "leadership", "communication"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Data pipeline fix validated and deployed. Beta users notified about data correction. Several responded positively. Kaylee tracking feedback - cautiously optimistic we can rebuild trust.",
+      "metadata": {
+        "source": "slack",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-17T15:30:00-07:00",
+        "tags": ["quality", "customer", "resolution"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Arlo taking 2-week leave starting Friday. Discussing permanent role change when he returns - possibly moving to less customer-facing work or documentation. He needs lower pressure environment.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-17T16:00:00-07:00",
+        "tags": ["hr", "performance", "support"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration redesign approved. Consultant providing architecture templates. Genevieve and I implementing changes starting tomorrow. Realistic new timeline: mid-December. Learning expensive lessons here.",
+      "metadata": {
+        "source": "email",
+        "user": "Moises Estrada",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-17T17:00:00-07:00",
+        "tags": ["architecture", "planning", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team reset meeting tomorrow. Agenda: 1) Acknowledge failures openly 2) Process improvements 3) Communication protocols 4) Workload redistribution 5) Team agreements moving forward. Mandatory attendance.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-17T18:00:00-07:00",
+        "tags": ["leadership", "meeting", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "All-hands reset meeting completed. Raw and difficult but necessary. Everyone acknowledged role in failures. New agreements: mandatory code reviews, improved communication protocols, realistic timelines, mental health support.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-18T10:00:00-07:00",
+        "tags": ["leadership", "culture", "process"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Appreciated Sawyer's apology. Working together on model retraining with updated data. Pearl helping with feature analysis. Team dynamic much better when we actually communicate instead of assuming.",
+      "metadata": {
+        "source": "slack",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-18T11:30:00-07:00",
+        "tags": ["collaboration", "machine-learning", "resolution"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Frontend sprint planning with realistic estimates. No more heroic efforts. Kaia, Pierce, Addilynn, and Iris dividing Arlo's work appropriately. Hiring backfill developer to join in December.",
+      "metadata": {
+        "source": "email",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-18T13:00:00-07:00",
+        "tags": ["planning", "leadership", "workload"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "New deployment process implemented: 1) Staging validation 2) Production schema verification 3) Gradual rollout 4) Automated rollback triggers 5) Post-deployment monitoring. Never repeating Monday's disaster.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-18T14:30:00-07:00",
+        "tags": ["process", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backend team sync productive. Canaan, Genevieve, Adelynn, Moises, and Zahir all aligned on priorities and communication expectations. Weekly architecture reviews starting next Monday.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-18T15:00:00-07:00",
+        "tags": ["leadership", "communication", "process"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Beta user retention improving. Lost 3 users during crisis but 12 new signups this week. Feedback mentions transparency in handling issues. Turning crisis into trust-building opportunity.",
+      "metadata": {
+        "source": "email",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-18T16:00:00-07:00",
+        "tags": ["customer", "feedback", "recovery"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model retraining complete. Accuracy at 94.8% with balanced false positive/negative rates. Salem validated across demographic groups. Baylor monitoring deployment. AI moderation back to optimal performance.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-18T17:00:00-07:00",
+        "tags": ["machine-learning", "success", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Mental health resources email sent to all staff. Uriel arranged EAP counseling access, flexible work hours, and optional wellness days. Several team members already taking advantage. Culture shift happening.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-18T18:00:00-07:00",
+        "tags": ["hr", "wellbeing", "culture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud architecture redesign 30% complete. Consultant reviewing our work daily. Genevieve learning advanced networking concepts. Moises documenting everything for team knowledge transfer. Slow but solid progress.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-19T10:00:00-07:00",
+        "tags": ["progress", "backend", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Error monitoring and alerting improvements deployed. Easton configured comprehensive dashboards. Early warning system for data anomalies. Should catch issues before they become disasters.",
+      "metadata": {
+        "source": "jira",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-19T11:30:00-07:00",
+        "tags": ["monitoring", "quality", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "User feedback feature implemented. Addilynn built feedback widget and Pierce integrated with support system. Users can now report issues directly from dashboard. Improving our responsiveness.",
+      "metadata": {
+        "source": "slack",
+        "user": "Kaia Ray",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-19T13:00:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "API versioning strategy finalized. Adelynn documenting all endpoints. Canaan implementing versioned routes. 6-month deprecation timeline for old versions. Clean migration path for frontend.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-19T14:30:00-07:00",
+        "tags": ["backend", "leadership", "architecture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Explainability improvements deployed. Salem added detailed reasoning for each moderation decision. User satisfaction with AI system increased 40%. Transparency building trust.",
+      "metadata": {
+        "source": "slack",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-19T15:00:00-07:00",
+        "tags": ["machine-learning", "collaboration", "success"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard final validation complete. All 47 checklist items verified. Bellamy and Declan conducted end-to-end testing. Database migrations validated in production-like environment. Ready for Monday deployment.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-19T16:00:00-07:00",
+        "tags": ["quality", "leadership", "preparation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Week 3 reflection: Started in crisis, ending with hope. Hard lessons learned about communication, process, and people. Team showing resilience. Still challenges ahead but we're rebuilding stronger.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-19T17:00:00-07:00",
+        "tags": ["leadership", "reflection", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Zahir fully recovered and back to full capacity. Working on compliance database optimizations. Appreciated team support during his illness and after deployment incident. Ready to contribute fully.",
+      "metadata": {
+        "source": "slack",
+        "user": "Zahir Holt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-20T09:00:00-07:00",
+        "tags": ["recovery", "backend", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Performance analytics showing improvements. Page load times down 45%, API response times stable, error rates near zero. Technical recovery matching cultural recovery. Momentum building.",
+      "metadata": {
+        "source": "email",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-20T10:30:00-07:00",
+        "tags": ["performance", "success", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Automated testing coverage increased to 92%. Kaylee and Louie expanded test suites. Easton implemented visual regression testing. Bellamy and Declan working on chaos engineering scenarios. Quality improving systematically.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-20T11:00:00-07:00",
+        "tags": ["quality", "leadership", "testing"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Documentation sprint this week. Iris leading effort to document all components, APIs, and processes. Pierce and Addilynn contributing. Creating knowledge base to prevent future confusion.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-20T13:00:00-07:00",
+        "tags": ["documentation", "leadership", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI team knowledge sharing session. Langston presented data drift detection techniques. Sawyer covered testing ML pipelines. Pearl explained model interpretability. Baylor and Salem shared deployment best practices. Excellent team learning.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-20T14:30:00-07:00",
+        "tags": ["learning", "machine-learning", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "collaborates_with", "target": "Salem Todd"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration progress: 55% complete. Network architecture redesign working well. Genevieve and Moises doing excellent work with consultant. On track for mid-December completion.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-20T15:00:00-07:00",
+        "tags": ["progress", "backend", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team morale survey results: Significant improvement from last week. 78% feel supported (up from 41%). 85% confident in new processes. 92% appreciate leadership transparency. Culture turning around.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-20T16:00:00-07:00",
+        "tags": ["hr", "culture", "success"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Thanksgiving week plans: Limited deployments, reduced meeting load, encouraged time off. Team earned rest after intense weeks. Compliance deployment Monday, then coasting into holiday.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-21T17:00:00-07:00",
+        "tags": ["leadership", "planning", "wellbeing"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    }
+  ]
+}

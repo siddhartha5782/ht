@@ -1,0 +1,954 @@
+{
+  "organization": {
+    "name": "NexTech Innovations",
+    "total_members": 24,
+    "date_range": "November 29-December 5, 2025",
+    "week_summary": "Week 5 brought new scandals as workplace affairs surfaced, creating additional HR nightmares. Anonymous tips, relationship disclosure failures, and favoritism concerns compounded the ongoing recovery from last week's terminations."
+  },
+  "week_5_entries": [
+    {
+      "content": "December planning meeting. Down to 24 employees after Zahir termination and Canaan resignation. Hiring pipeline active but need 2-3 months to fill positions. Focusing on stability and team rebuilding.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-29T09:00:00-07:00",
+        "tags": ["planning", "leadership", "recovery"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Anonymous tip received through HR portal. Claims Richard Galvan and Kaia Ray are in undisclosed romantic relationship. Company policy requires disclosure to avoid conflicts of interest. Investigating immediately.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-29T10:30:00-07:00",
+        "tags": ["hr", "investigation", "policy"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Not another HR issue. We literally just finished dealing with last week's nightmare. If Richard has undisclosed relationship with direct report, this is serious policy violation. Meeting with both today.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-29T11:00:00-07:00",
+        "tags": ["hr", "crisis", "leadership"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Meeting with Richard and Kaia confirmed - they've been dating for 6 weeks. Richard claims he 'forgot' to file disclosure paperwork. Kaia says she thought Richard already reported it. Clear policy violation.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-29T13:00:00-07:00",
+        "tags": ["hr", "investigation", "violation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Reviewing Kaia's recent promotions and project assignments. She got lead on two major features right after relationship started. Richard's favoritism now suspect. Pierce and Addilynn may have legitimate grievance.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-29T14:00:00-07:00",
+        "tags": ["hr", "investigation", "favoritism"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Frontend team noticed Richard and Kaia arriving together multiple mornings, long lunch breaks, closed-door meetings. Pierce mentioned it seemed 'unprofessional' but didn't realize extent. Team dynamics compromised.",
+      "metadata": {
+        "source": "email",
+        "user": "Addilynn Floyd",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-29T15:00:00-07:00",
+        "tags": ["observation", "team", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Second anonymous tip: Sawyer Ponce and Pearl Kerr also in relationship. Both on same AI team under Hudson but not direct reports to each other. Still requires disclosure per policy. Another investigation.",
+      "metadata": {
+        "source": "jira",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-29T16:00:00-07:00",
+        "tags": ["hr", "investigation", "policy"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This is becoming pattern. After last week's terminations and resignations, now relationship disclosure violations. Company culture has serious problems. Emergency leadership meeting tonight.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-29T17:00:00-07:00",
+        "tags": ["crisis", "leadership", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Sawyer and Pearl confirmed relationship - been together 3 months. They claim ignorance of disclosure policy. Hudson unaware of relationship. Less severe than Richard/Kaia but still violation.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-29T18:00:00-07:00",
+        "tags": ["hr", "investigation", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Rumor spreading that Genevieve and Moises are also involved. Dallas asking me directly. I have no evidence but tension high. Team paranoid about who's dating who. This is toxic workplace behavior.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-30T08:00:00-07:00",
+        "tags": ["rumor", "hr", "culture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Interviewed Pierce and Addilynn about Richard's management. Both confirm Kaia received preferential treatment - best projects, flexible hours, public praise while others got criticism. Favoritism clear.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-30T09:30:00-07:00",
+        "tags": ["hr", "investigation", "favoritism"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard Galvan suspended pending full investigation. Kaia reassigned to report directly to me temporarily. Richard's management decisions being reviewed. Multiple policy violations confirmed.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-30T10:00:00-07:00",
+        "tags": ["hr", "suspension", "action"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Frontend team in chaos. Manager suspended, lead developer (Kaia) under scrutiny. Pierce taking interim lead but uncomfortable. Addilynn and Iris worried about project continuity. Arlo returning to this mess.",
+      "metadata": {
+        "source": "email",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-30T11:00:00-07:00",
+        "tags": ["crisis", "team", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Sawyer and Pearl receiving written warnings for disclosure violation. Required to file formal relationship disclosure immediately. No evidence of favoritism but monitoring collaboration patterns going forward.",
+      "metadata": {
+        "source": "jira",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-30T13:00:00-07:00",
+        "tags": ["hr", "warning", "action"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia extremely upset - says relationship was consensual and she earned promotions through work quality. Feels punished for Richard's failures. Considering legal counsel about career damage.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-30T14:00:00-07:00",
+        "tags": ["hr", "reaction", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Genevieve and Moises addressed rumors directly - they are NOT in relationship. Frustrated by gossip culture developing. Want to focus on work, not workplace drama. Team morale suffering from speculation.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-30T15:00:00-07:00",
+        "tags": ["rumor", "team", "morale"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Third anonymous tip: Bellamy Jenkins and Declan Underwood from QA team dating. Belle Hines aware and approved disclosure months ago. This one actually properly handled per policy. First good news.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-30T16:00:00-07:00",
+        "tags": ["hr", "policy", "proper"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Who is sending these anonymous tips? Someone clearly has agenda. Timing suspicious - right after Zahir termination and Canaan resignation. Internal sabotage or genuinely concerned employee?",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-30T17:00:00-07:00",
+        "tags": ["investigation", "concern", "leadership"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Company-wide email about relationship disclosure policy. Everyone must confirm compliance by end of week. Any undisclosed relationships must be reported immediately. Zero tolerance going forward.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-30T18:00:00-07:00",
+        "tags": ["hr", "policy", "communication"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Arlo back from leave today. Walked into complete chaos - manager suspended, team restructured, relationship scandals. Questioning if he should have just stayed on leave or found new job.",
+      "metadata": {
+        "source": "slack",
+        "user": "Arlo Hayes",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-01T09:00:00-07:00",
+        "tags": ["return", "morale", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard investigation findings: Clear favoritism toward Kaia in assignments, reviews, compensation recommendations. Undisclosed relationship created conflict of interest. Recommending termination or demotion.",
+      "metadata": {
+        "source": "email",
+        "user": "External HR Consultant",
+        "role": "Consultant",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-01T10:00:00-07:00",
+        "tags": ["hr", "investigation", "findings"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard accepting demotion to Senior Developer instead of termination. Will not manage anyone. Relationship with Kaia can continue if properly disclosed. Significant salary reduction. Career damaged.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-01T11:00:00-07:00",
+        "tags": ["hr", "demotion", "consequence"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia's promotions being reviewed but not reversed - work quality genuinely high. However, perception of favoritism means she won't get lead roles for 6 months. Career trajectory damaged despite talent.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-01T13:00:00-07:00",
+        "tags": ["hr", "consequence", "career"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Need new FE manager immediately. Pierce doesn't want permanent role. Considering external hire vs promoting Iris or Addilynn. Richard's demotion leaves leadership gap during critical period.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-01T14:00:00-07:00",
+        "tags": ["hiring", "leadership", "planning"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backend team working well despite everything. Genevieve strong technical leader, Moises reliable, Adelynn improving. No drama here thankfully. One team functioning normally is miracle right now.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-01T15:00:00-07:00",
+        "tags": ["team", "stability", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI team awkward after Sawyer/Pearl warnings. Langston making jokes, Baylor staying quiet. Hudson being overly formal to avoid any appearance of impropriety. Team dynamics strained.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-01T16:00:00-07:00",
+        "tags": ["team", "awkward", "morale"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Anonymous tipster identity discovered - it was Louie Patterson from QA. He says he reported violations out of principle after Zahir situation. Uriel counseling him on appropriate channels vs anonymous reporting.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-01T17:00:00-07:00",
+        "tags": ["investigation", "hr", "discovery"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Louie Patterson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Louie's intentions good but methods questionable. Anonymous tips created witch-hunt atmosphere. However, he DID expose legitimate policy violations. Complex situation with no clear right answer.",
+      "metadata": {
+        "source": "slack",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-01T18:00:00-07:00",
+        "tags": ["reflection", "leadership", "ethics"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Louie Patterson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team division clear: Some people think Louie is hero whistleblower. Others think he's vindictive troublemaker. Kaylee and Easton avoiding him. Bellamy and Declan defending him. QA team fracturing.",
+      "metadata": {
+        "source": "email",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-02T09:00:00-07:00",
+        "tags": ["team", "conflict", "morale"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard's demotion official. He'll work as individual contributor on low-priority projects. Relationship with Kaia now properly disclosed. Both staying but career implications severe for both.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-02T10:00:00-07:00",
+        "tags": ["hr", "consequence", "resolution"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Pierce promoted to interim Frontend Manager. Reluctant but accepting responsibility. Iris and Addilynn supporting him. Arlo assigned to documentation projects - lower stress role per his request.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-02T11:00:00-07:00",
+        "tags": ["promotion", "leadership", "restructure"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia requesting transfer to different team to escape favoritism perception. Considering move to QA or AI team. Just wants to work without constant scrutiny and whispers.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-02T13:00:00-07:00",
+        "tags": ["transfer", "hr", "career"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Sawyer and Pearl keeping relationship but extremely professional at work now. Over-correcting to avoid any appearance of favoritism. Uncomfortable but necessary during sensitive period.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-02T14:00:00-07:00",
+        "tags": ["team", "professional", "observation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Productivity metrics down 35% company-wide. Too much drama, not enough work. Projects behind schedule. Technical debt accumulating. Need to stabilize culture before we can rebuild momentum.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-02T15:00:00-07:00",
+        "tags": ["productivity", "concern", "metrics"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "External reputation damaged. Candidates withdrawing from interview process after researching company. Glassdoor reviews tanking. Recruiting nearly impossible right now. Brand recovery needed urgently.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-02T16:00:00-07:00",
+        "tags": ["reputation", "recruiting", "crisis"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Board meeting tomorrow. Need to explain: 1 termination, 2 resignations, 1 demotion, 1 transfer, multiple relationship scandals, productivity collapse, recruitment issues. Preparing for difficult questions.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-02T17:00:00-07:00",
+        "tags": ["leadership", "accountability", "board"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Mandatory all-hands meeting scheduled. Addressing relationship policies, anonymous reporting protocols, favoritism concerns. Setting boundaries while acknowledging people are human. Delicate balance needed.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-02T18:00:00-07:00",
+        "tags": ["communication", "leadership", "policy"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "All-hands meeting completed. Honest discussion about workplace relationships, power dynamics, disclosure importance. Some employees relieved by clarity. Others resentful of increased scrutiny. Mixed reception.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-03T10:00:00-07:00",
+        "tags": ["communication", "leadership", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Board expressed serious concerns about company culture and leadership oversight. Gave me 90 days to demonstrate measurable improvement or they'll consider leadership changes. My job on line.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-03T11:00:00-07:00",
+        "tags": ["board", "pressure", "accountability"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia transfer approved - moving to AI team as ML Engineer. Fresh start away from FE team and Richard. Hudson committed to fair treatment. Baylor mentoring her through transition.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-03T13:00:00-07:00",
+        "tags": ["transfer", "team", "fresh-start"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Pierce finding his footing as FE manager. Iris and Addilynn stepping up. Richard working quietly on individual tasks. Team slowly stabilizing but tension remains. Will take time to rebuild trust.",
+      "metadata": {
+        "source": "email",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-03T14:00:00-07:00",
+        "tags": ["leadership", "recovery", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "QA team mediating Louie situation. Kaylee and Easton agree to work professionally despite discomfort. Bellamy and Declan appreciate his honesty but acknowledge approach was problematic. Fragile peace.",
+      "metadata": {
+        "source": "slack",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-03T15:00:00-07:00",
+        "tags": ["team", "mediation", "resolution"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Hired organizational psychologist for monthly team health sessions. Starting January. Focus on communication, boundaries, psychological safety. Proactive investment in culture repair.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-03T16:00:00-07:00",
+        "tags": ["hr", "culture", "investment"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration progress slow but steady. Genevieve and Moises solid partnership. Adelynn contributing well. Backend team is model of professionalism amid chaos. Grateful for their stability.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-03T17:00:00-07:00",
+        "tags": ["progress", "team", "gratitude"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI moderation system stable despite team drama. Sawyer, Langston, Pearl, Baylor maintaining professionalism. Technical excellence continues even when personal lives complicated. Silver lining.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-04T09:00:00-07:00",
+        "tags": ["success", "team", "professional"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Analytics platform beta users stable. Despite internal chaos, external product quality maintained. Users don't see our dysfunction. That's testament to team's professionalism under pressure.",
+      "metadata": {
+        "source": "slack",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-04T10:00:00-07:00",
+        "tags": ["quality", "success", "customer"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard and Kaia handling separation professionally. No drama, no public displays. Both focused on work. Mature response to difficult situation. Respect their dignity through this.",
+      "metadata": {
+        "source": "email",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-04T11:00:00-07:00",
+        "tags": ["observation", "professional", "respect"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Year-end bonuses significantly reduced due to productivity losses and drama costs. Team disappointed but understand business reality. Another morale hit in difficult period.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-04T13:00:00-07:00",
+        "tags": ["compensation", "morale", "reality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard performing flawlessly. One project completely drama-free. Belle's QA team professional and effective. Salem integrating well. Bright spot in difficult month.",
+      "metadata": {
+        "source": "email",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-04T14:00:00-07:00",
+        "tags": ["success", "quality", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Week 5 retrospective: Relationship scandals revealed systemic policy failures. Lost manager to demotion, top developer changed teams, trust damaged further. But also: policies strengthened, boundaries clarified, some stability emerging.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-05T17:00:00-07:00",
+        "tags": ["leadership", "reflection", "recovery"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    }
+  ]
+}

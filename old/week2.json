@@ -1,0 +1,1140 @@
+{
+  "organization": {
+    "name": "NexTech Innovations",
+    "total_members": 26,
+    "date_range": "November 8-14, 2025",
+    "week_summary": "Week 2 showed mixed results with analytics platform beta launch success, but cloud migration delays, performance issues in AI moderation, and team coordination challenges emerged."
+  },
+  "week_2_entries": [
+    {
+      "content": "Analytics platform beta launched successfully! Over 500 signups in first 6 hours. Monitoring for issues but initial feedback very positive. Great work to Richard's FE team and Dallas's BE team.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-08T09:00:00-07:00",
+        "tags": ["success", "leadership", "launch"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Critical issue: API rate limiting triggering false positives for legitimate users. Canaan is investigating but he's been unresponsive this morning. Need this resolved ASAP - affecting beta users.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-08T10:30:00-07:00",
+        "tags": ["critical", "issue", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Dashboard rendering issues on Safari mobile reported by 3 beta users. Arlo looked at it briefly but said it works on his device. Need someone to prioritize this - Pierce, can you take lead?",
+      "metadata": {
+        "source": "email",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-08T11:15:00-07:00",
+        "tags": ["bug", "leadership", "frontend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI moderation system showing performance degradation. Response times increased from 85ms to 340ms over weekend. Investigating potential memory leak. Sawyer and Langston on it.",
+      "metadata": {
+        "source": "jira",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-08T12:00:00-07:00",
+        "tags": ["performance", "issue", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Found the rate limiting bug - configuration error in Redis TTL settings. Fixed and deploying now. Sorry for delayed response, had family emergency this morning but should have communicated sooner.",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-08T14:30:00-07:00",
+        "tags": ["bug-fix", "communication", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Beta user feedback compilation: 4.2/5 average rating. Main complaints are Safari mobile issues and occasional slow load times. 12 feature requests logged. Kaylee organizing by priority.",
+      "metadata": {
+        "source": "email",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-08T15:00:00-07:00",
+        "tags": ["feedback", "testing", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Still can't reproduce Safari mobile issue. Tested on iPhone 14 and 15 with latest iOS. Addilynn suggested it might be specific to older iOS versions. Need test devices to investigate properly.",
+      "metadata": {
+        "source": "slack",
+        "user": "Arlo Hayes",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-08T16:30:00-07:00",
+        "tags": ["bug", "frontend", "investigation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Memory leak identified in AI model inference pipeline. Batch processing wasn't releasing resources properly. Salem fixing now. Will need to restart production services during low-traffic window tonight.",
+      "metadata": {
+        "source": "jira",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-08T17:15:00-07:00",
+        "tags": ["bug", "machine-learning", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration deadline slipping. Originally planned for Nov 15 but infrastructure testing revealed network latency issues between regions. Need 1 week extension. Genevieve investigating root cause.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-08T18:00:00-07:00",
+        "tags": ["delay", "issue", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Rough start to the week with multiple production issues. Canaan - appreciate the fix but communication is critical during incidents. Dallas - approved 1 week migration extension. Let's regroup Wednesday on priorities.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-08T18:30:00-07:00",
+        "tags": ["leadership", "communication", "planning"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI moderation performance restored after service restart. Response times back to 90ms average. Salem's fix deployed. Monitoring closely for next 24 hours to ensure stability.",
+      "metadata": {
+        "source": "slack",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-09T08:00:00-07:00",
+        "tags": ["bug-fix", "machine-learning", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Reproduced Safari issue on iOS 15.6! Pierce was right - it's the flexbox polyfill loading order. Working on fix now. Should have patch ready by EOD.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-09T10:30:00-07:00",
+        "tags": ["bug-fix", "frontend", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Network latency investigation complete. Issue is DNS resolution time across regions. Moises and I implementing caching strategy but this is more complex than expected. May need architecture review.",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-09T11:15:00-07:00",
+        "tags": ["investigation", "backend", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard testing falling behind schedule. Bellamy was supposed to complete security test suite by yesterday but only 60% done. Had questions that went unanswered over weekend.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-09T13:00:00-07:00",
+        "tags": ["delay", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Feature request from beta users: bulk export functionality. Iris and I can implement this week but need backend API support. Adelynn, can you prioritize the export endpoints?",
+      "metadata": {
+        "source": "slack",
+        "user": "Kaia Ray",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-09T14:30:00-07:00",
+        "tags": ["feature", "collaboration", "frontend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model accuracy dropped to 92.1% overnight. Investigating if this is data drift or deployment issue. Pearl checking production data distributions. Baylor reviewing model versioning logs.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-09T15:15:00-07:00",
+        "tags": ["issue", "machine-learning", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Sorry for the delays on compliance testing. Had blocker on test data generation - needed production-like data but wasn't sure about data privacy protocols. Declan helping now, should catch up by tomorrow.",
+      "metadata": {
+        "source": "slack",
+        "user": "Bellamy Jenkins",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-09T16:00:00-07:00",
+        "tags": ["delay", "testing", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backend team stretched thin. Canaan on analytics issues, Genevieve on migration, Adelynn handling multiple requests. Zahir has been quiet this week - not seeing much progress on his assigned tasks.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-09T17:00:00-07:00",
+        "tags": ["leadership", "workload", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Safari mobile fix deployed. Testing across iOS 14, 15, 16 and all working correctly now. Addilynn helped validate. Monitoring for any new user reports.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-09T18:15:00-07:00",
+        "tags": ["bug-fix", "frontend", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Accuracy drop was deployment issue - wrong model version loaded during restart. Salem caught it. Reverting to correct version. This is concerning - our deployment process needs better validation.",
+      "metadata": {
+        "source": "email",
+        "user": "Pearl Kerr",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-10T09:00:00-07:00",
+        "tags": ["issue", "machine-learning", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Bulk export API endpoints ready but only basic implementation. Adelynn rushed through it - no rate limiting, no pagination, will crash with large datasets. Need proper implementation before FE can use.",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-10T10:30:00-07:00",
+        "tags": ["quality", "backend", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Working on multiple priorities simultaneously and quality suffering. Need to focus on cloud migration primarily. Canaan - please review my export API code and let me know what needs fixing.",
+      "metadata": {
+        "source": "email",
+        "user": "Adelynn Patton",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-10T11:15:00-07:00",
+        "tags": ["workload", "collaboration", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Accessibility issues found in new chart components. Easton identified missing ARIA labels and keyboard navigation problems. Arlo's components need revision before we can promote to production.",
+      "metadata": {
+        "source": "jira",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-10T13:00:00-07:00",
+        "tags": ["accessibility", "quality", "testing"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Didn't realize accessibility was blocking requirement for those charts. Been focused on performance optimizations. Can Iris help? She has more experience with ARIA patterns than I do.",
+      "metadata": {
+        "source": "slack",
+        "user": "Arlo Hayes",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-10T14:30:00-07:00",
+        "tags": ["accessibility", "collaboration", "frontend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model deployment automation pipeline implemented. Baylor built validation checks to prevent wrong version deployments. Should prevent yesterday's incident from happening again.",
+      "metadata": {
+        "source": "email",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-10T15:15:00-07:00",
+        "tags": ["automation", "machine-learning", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "DNS caching strategy not working as expected. Load times still high across regions. Moises suggesting we bring in external networking consultant. This is beyond our current expertise.",
+      "metadata": {
+        "source": "slack",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-10T16:00:00-07:00",
+        "tags": ["issue", "backend", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Zahir called in sick today. He mentioned feeling unwell yesterday too. Hope he recovers soon - we need him for the migration work.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-10T17:00:00-07:00",
+        "tags": ["team", "absence", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance testing caught up! Declan was huge help with test data generation. All security test cases passing. Integration tests tomorrow, then ready for final stakeholder demo.",
+      "metadata": {
+        "source": "jira",
+        "user": "Bellamy Jenkins",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-10T18:15:00-07:00",
+        "tags": ["testing", "collaboration", "progress"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team meeting to address this week's challenges. Quality issues, missed deadlines, communication gaps need attention. Scheduling 1-on-1s with those struggling. We'll get through this but need better coordination.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-10T18:45:00-07:00",
+        "tags": ["leadership", "performance", "communication"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Working with Arlo on accessibility fixes for charts. He's right that ARIA patterns are complex - creating reusable templates we can apply across all components. Should have this resolved by Thursday.",
+      "metadata": {
+        "source": "slack",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-11T09:00:00-07:00",
+        "tags": ["accessibility", "collaboration", "frontend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Reviewed Adelynn's export API code. Major issues: no input validation, SQL injection vulnerability, no error handling. I'll pair program with her today to refactor properly. This needs senior review before merging.",
+      "metadata": {
+        "source": "email",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-11T10:00:00-07:00",
+        "tags": ["security", "collaboration", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Data drift analysis complete. Production traffic patterns shifted significantly over weekend - new user segment with different behavior. Retraining model with updated data. Pearl assisting with feature engineering.",
+      "metadata": {
+        "source": "slack",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-11T11:30:00-07:00",
+        "tags": ["machine-learning", "collaboration", "development"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Beta user complaints increasing about slow dashboard loads. Canaan mentioned database query issues. Need immediate optimization - this is hurting our beta reputation.",
+      "metadata": {
+        "source": "jira",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-11T13:00:00-07:00",
+        "tags": ["performance", "issue", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Animation performance improvements for dashboard. Kaia optimized re-renders and I implemented virtualization for large lists. Should see significant improvement in perceived speed.",
+      "metadata": {
+        "source": "slack",
+        "user": "Addilynn Floyd",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-11T14:30:00-07:00",
+        "tags": ["performance", "collaboration", "frontend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Approved hiring external networking consultant for cloud migration. We're at our limits and can't afford more delays. Consultant starting Friday, will work with Genevieve and Moises.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-11T15:00:00-07:00",
+        "tags": ["leadership", "planning", "decision"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Pairing session with Canaan extremely helpful. Learning proper security practices and error handling patterns. Export API refactored and much more robust now. Appreciate his patience teaching me.",
+      "metadata": {
+        "source": "slack",
+        "user": "Adelynn Patton",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-11T16:15:00-07:00",
+        "tags": ["collaboration", "learning", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Zahir still out sick. Redistributing his cloud migration tasks to Genevieve and Moises. This puts more pressure on already stretched team. May need to deprioritize some features.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-11T17:00:00-07:00",
+        "tags": ["workload", "leadership", "planning"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard integration tests all passing! Final demo with stakeholders scheduled for Friday. Easton validated all audit trail functionality. Ready for production deployment next week.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-11T18:00:00-07:00",
+        "tags": ["success", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "1-on-1 with Arlo. Discussed accessibility knowledge gaps and overwhelm with multiple priorities. Pairing him with Iris was right call. Also reducing his workload temporarily - quality over quantity.",
+      "metadata": {
+        "source": "email",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-12T09:00:00-07:00",
+        "tags": ["leadership", "development", "support"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Database queries optimized. Added strategic indexes and rewrote N+1 queries. Dashboard load times reduced from 8s to 1.2s. Kaylee validating with beta users - feedback should improve.",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-12T10:30:00-07:00",
+        "tags": ["performance", "backend", "optimization"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Retrained model deployed. Accuracy back to 94.1%. Salem monitoring false positive rates. Also implemented automated alerts for future data drift detection.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-12T11:15:00-07:00",
+        "tags": ["machine-learning", "leadership", "success"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Accessibility improvements complete and tested. Arlo learned a lot from this. All chart components now WCAG 2.1 AA compliant. Louie validated with screen readers - working perfectly.",
+      "metadata": {
+        "source": "slack",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-12T13:00:00-07:00",
+        "tags": ["accessibility", "collaboration", "success"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Beta user feedback improving significantly after yesterday's performance fixes. Rating increased to 4.6/5. Users specifically mentioned speed improvements. Great team effort!",
+      "metadata": {
+        "source": "jira",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-12T14:30:00-07:00",
+        "tags": ["feedback", "success", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Bulk export API complete and properly implemented. Rate limiting, pagination, proper error handling all in place. Kaia and Iris can now integrate on frontend. Thanks Canaan for the mentoring.",
+      "metadata": {
+        "source": "email",
+        "user": "Adelynn Patton",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-12T15:15:00-07:00",
+        "tags": ["backend", "collaboration", "success"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Networking consultant reviewed our cloud architecture. Identified 3 major issues in our setup. Solutions exist but require significant refactoring. Genevieve and Moises working with consultant on implementation plan.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-12T16:00:00-07:00",
+        "tags": ["architecture", "leadership", "planning"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model inference optimization complete. Baylor implemented batching improvements that reduced P95 latency from 110ms to 75ms. Production capacity increased by 40% without additional infrastructure.",
+      "metadata": {
+        "source": "email",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-12T17:00:00-07:00",
+        "tags": ["machine-learning", "collaboration", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Zahir back from sick leave but still not 100%. Working limited hours from home. Keeping him off critical path items until fully recovered.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-12T18:00:00-07:00",
+        "tags": ["team", "health", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Weekly team update: Tough week but strong recovery. Analytics platform back on track, AI moderation stable, compliance ready for demo. Cloud migration still challenging but consultant helping. Proud of team resilience.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-12T18:30:00-07:00",
+        "tags": ["leadership", "collaboration", "reflection"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Integrating bulk export with frontend. Adelynn's API working well. Added progress indicators and download management. Pierce helping with file format options. Should ship this feature next week.",
+      "metadata": {
+        "source": "slack",
+        "user": "Kaia Ray",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-13T09:00:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration revised timeline: Network refactoring will take 2 weeks. New target date Nov 29. Consultant confident this timeline is achievable. Moises leading implementation with consultant guidance.",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-13T10:30:00-07:00",
+        "tags": ["planning", "backend", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "A/B testing framework for model improvements implemented. Pearl designed experiment infrastructure and I built metrics tracking. Can now test model variants on production traffic safely.",
+      "metadata": {
+        "source": "slack",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-13T11:15:00-07:00",
+        "tags": ["machine-learning", "collaboration", "testing"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Load testing for bulk export feature. API handles 100 concurrent large exports without degradation. Bellamy verified download integrity across different file formats. Ready for production.",
+      "metadata": {
+        "source": "jira",
+        "user": "Declan Underwood",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-13T13:00:00-07:00",
+        "tags": ["testing", "collaboration", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "User onboarding flow improvements. Addilynn redesigned welcome screens and I implemented interactive tutorials. Beta users mentioned initial confusion - this should help significantly.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-13T14:30:00-07:00",
+        "tags": ["frontend", "collaboration", "ux"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Monitoring dashboards consolidated. Canaan unified metrics across all services. Single pane of glass for system health. Much easier to spot issues early now.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-13T15:15:00-07:00",
+        "tags": ["monitoring", "leadership", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Explainability feature getting positive user feedback. Salem added confidence scores to predictions. Users appreciate transparency in moderation decisions. Some asking for appeals process - logging for future consideration.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-13T16:00:00-07:00",
+        "tags": ["feedback", "machine-learning", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard stakeholder demo tomorrow. Final rehearsal today went smoothly. Easton and Declan prepared demo script. All functionality working perfectly. Confident about approval.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-13T17:00:00-07:00",
+        "tags": ["preparation", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "HR check-in: Team stress levels elevated after this week's challenges. Uriel recommending mental health day next Friday for anyone who needs it. Also planning team building activity for end of month.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-13T18:00:00-07:00",
+        "tags": ["hr", "wellbeing", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard demo approved! Stakeholders impressed with audit trail functionality and security features. Production deployment scheduled for Monday. Belle's team did outstanding work.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-14T14:00:00-07:00",
+        "tags": ["success", "leadership", "approval"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Week 2 retrospective: Rough start but strong finish. Learned about communication importance during incidents, code review standards, and capacity planning. Cloud migration delayed but consultant providing valuable expertise.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-14T17:00:00-07:00",
+        "tags": ["leadership", "reflection", "learning"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    }
+  ]
+}

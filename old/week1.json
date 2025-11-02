@@ -1,0 +1,1216 @@
+{
+  "organization": {
+    "name": "NexTech Innovations",
+    "total_members": 26,
+    "date_range": "November 1-7, 2025"
+  },
+  "projects": [
+    "cloud_migration_initiative",
+    "user_analytics_platform",
+    "ai_content_moderation",
+    "performance_optimization",
+    "compliance_dashboard"
+  ],
+  "week_1_entries": [
+    {
+      "content": "Starting the week with focus on cloud migration timeline. Need all managers to review resource allocation for Q4 sprint. Budget approved for additional infrastructure - let's make this transition seamless.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-01T08:00:00-07:00",
+        "tags": ["leadership", "planning", "strategy"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Frontend architecture review completed. Addilynn and Pierce proposed component library restructuring that could reduce bundle size by 30%. Scheduling deep dive with the full FE team tomorrow.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-01T09:15:00-07:00",
+        "tags": ["leadership", "performance", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Database migration scripts for cloud infrastructure ready. Canaan handled the schema updates and Zahir optimized the indexing strategy. Running final tests on staging before presenting to Dallas.",
+      "metadata": {
+        "source": "slack",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-01T10:30:00-07:00",
+        "tags": ["collaboration", "backend", "database"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Content moderation model training pipeline established. Sawyer built the data preprocessing module and I'm handling model architecture. Initial accuracy at 91% - aiming for 95% before production deployment.",
+      "metadata": {
+        "source": "jira",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-01T11:45:00-07:00",
+        "tags": ["machine-learning", "collaboration", "development"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Automated test coverage report: analytics platform at 78%. Louie and Kaylee focused on API endpoint testing this week. Found two edge cases in data aggregation logic that Adelynn is addressing.",
+      "metadata": {
+        "source": "email",
+        "user": "Easton O'Donnell",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-01T13:00:00-07:00",
+        "tags": ["testing", "collaboration", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Working on responsive dashboard layouts with Kaia. The grid system is adapting well across devices. Iris provided feedback on accessibility - implementing ARIA labels and keyboard navigation improvements.",
+      "metadata": {
+        "source": "slack",
+        "user": "Arlo Hayes",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-01T14:30:00-07:00",
+        "tags": ["collaboration", "frontend", "accessibility"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "API rate limiting and caching strategy finalized. Moises implemented Redis integration and I'm handling the middleware. Load testing scheduled with QA team for Wednesday - expecting 5x current capacity.",
+      "metadata": {
+        "source": "jira",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-01T15:45:00-07:00",
+        "tags": ["backend", "collaboration", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Feature extraction pipeline for content analysis complete. Salem built the text vectorization module. Baylor is working on image feature extraction. Planning integration testing early next week.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pearl Kerr",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-01T16:15:00-07:00",
+        "tags": ["machine-learning", "collaboration", "development"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Security audit findings for compliance dashboard reviewed. Bellamy identified authentication flow improvements needed. Declan is updating the security test suite. No critical issues - mostly hardening recommendations.",
+      "metadata": {
+        "source": "email",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-01T17:00:00-07:00",
+        "tags": ["security", "leadership", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Weekly sync with managers productive. Cloud migration on track, AI moderation showing great progress, performance optimization ahead of schedule. Compliance dashboard needs focus - prioritizing next sprint.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-01T17:30:00-07:00",
+        "tags": ["leadership", "planning", "collaboration"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Component library documentation update in progress. Pierce is writing integration guides and Addilynn is creating live examples. Want this ready before the architecture changes go live.",
+      "metadata": {
+        "source": "slack",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-02T08:30:00-07:00",
+        "tags": ["documentation", "collaboration", "frontend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Microservices decomposition plan ready for review. Zahir mapped service boundaries and Genevieve designed the communication patterns. Meeting with Dallas at 2pm to finalize approach.",
+      "metadata": {
+        "source": "email",
+        "user": "Adelynn Patton",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-02T09:00:00-07:00",
+        "tags": ["architecture", "collaboration", "backend"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model interpretability framework implemented. Working with Langston on generating explanation outputs for flagged content. This transparency will be crucial for user trust and compliance requirements.",
+      "metadata": {
+        "source": "slack",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-02T10:15:00-07:00",
+        "tags": ["machine-learning", "collaboration", "compliance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Performance testing infrastructure setup complete. Kaylee configured the load generators and I'm writing the test scenarios. Ready to validate Canaan's API optimizations on Wednesday as planned.",
+      "metadata": {
+        "source": "jira",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-02T11:30:00-07:00",
+        "tags": ["testing", "collaboration", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Real-time analytics visualization working beautifully. Arlo's dashboard components integrate perfectly with the WebSocket feeds. Kaia optimized the rendering - smooth even with 1000+ data points updating per second.",
+      "metadata": {
+        "source": "slack",
+        "user": "Addilynn Floyd",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-02T13:00:00-07:00",
+        "tags": ["frontend", "collaboration", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backend team sprint planning complete. Cloud migration has highest priority, followed by analytics platform API work. Canaan leading performance optimization, Genevieve on migration, Adelynn on analytics, Zahir and Moises splitting support duties.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-02T14:00:00-07:00",
+        "tags": ["leadership", "planning", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Bias detection in content moderation model showing promising results. Salem implemented fairness metrics and Pearl is running validation across demographic groups. Want to ensure ethical AI deployment.",
+      "metadata": {
+        "source": "email",
+        "user": "Baylor Meadows",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-02T15:30:00-07:00",
+        "tags": ["machine-learning", "collaboration", "ethics"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance reporting module tests passing. Bellamy wrote comprehensive test cases for audit trail functionality. Declan validated data encryption at rest and in transit. Ready for stakeholder demo next week.",
+      "metadata": {
+        "source": "slack",
+        "user": "Easton O'Donnell",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-02T16:15:00-07:00",
+        "tags": ["testing", "collaboration", "compliance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Q4 headcount planning discussion with Uriel. Team performing exceptionally - considering two additional QA engineers and one AI researcher for Q1. Budget proposal due to Valentina by Nov 15.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-02T17:00:00-07:00",
+        "tags": ["hr", "leadership", "planning"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Dark mode implementation complete! Pierce handled the theming system and I implemented the toggle component. Works seamlessly across all pages. Users are going to love this feature.",
+      "metadata": {
+        "source": "slack",
+        "user": "Kaia Ray",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-03T09:00:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Database replication strategy for cloud migration validated. Moises configured the multi-region setup and Zahir tested failover scenarios. Zero data loss during simulated outages. Excellent work!",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-03T10:30:00-07:00",
+        "tags": ["backend", "leadership", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Training data augmentation pipeline operational. Langston generated synthetic examples for edge cases. Model now handles rare content types much better - accuracy up to 93.5%.",
+      "metadata": {
+        "source": "slack",
+        "user": "Salem Todd",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-03T11:15:00-07:00",
+        "tags": ["machine-learning", "collaboration", "development"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Performance testing results exceeded expectations! API response times under 50ms at 5x load. Canaan's caching strategy is brilliant. Kaylee documented all metrics - ready to present to leadership.",
+      "metadata": {
+        "source": "jira",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-03T13:00:00-07:00",
+        "tags": ["testing", "collaboration", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Export functionality for analytics dashboard implemented. Iris built the PDF generator and Arlo added CSV export. Supporting multiple formats based on user feedback from beta testers.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-03T14:30:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Event-driven architecture for analytics data pipeline complete. Genevieve implemented the message queue and Adelynn built the consumer services. Processing 10k events per second in testing.",
+      "metadata": {
+        "source": "email",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-03T15:45:00-07:00",
+        "tags": ["backend", "collaboration", "architecture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model serving infrastructure deployed to staging. Sawyer set up the inference API and Pearl configured auto-scaling. Latency under 100ms for 95th percentile. Production deployment scheduled for Friday.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-03T16:30:00-07:00",
+        "tags": ["machine-learning", "leadership", "deployment"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Accessibility audit results excellent. Easton tested with screen readers and Declan validated keyboard navigation. Only minor fixes needed in compliance dashboard - Bellamy already implementing.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-03T17:15:00-07:00",
+        "tags": ["accessibility", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Employee engagement survey results in. 94% satisfaction score - highest we've seen! Team especially appreciates flexible work arrangements and professional development opportunities. Sharing detailed results with managers tomorrow.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-03T18:00:00-07:00",
+        "tags": ["hr", "leadership", "culture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "State management refactoring complete. Addilynn migrated to the new context system and Kaia updated all consuming components. Bundle size reduced by 18% and performance improved noticeably.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-04T08:30:00-07:00",
+        "tags": ["frontend", "leadership", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Container orchestration for cloud migration finalized. Zahir configured Kubernetes clusters and Moises set up CI/CD pipelines. Automated deployments working smoothly across all environments.",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-04T09:45:00-07:00",
+        "tags": ["backend", "collaboration", "devops"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "False positive analysis complete. Baylor identified patterns in misclassified content and Langston is retraining with adjusted weights. Expect false positive rate to drop from 2.1% to under 1.5%.",
+      "metadata": {
+        "source": "slack",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-04T11:00:00-07:00",
+        "tags": ["machine-learning", "collaboration", "optimization"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Integration testing between frontend and new analytics APIs going well. Kaylee found minor data format inconsistencies that Adelynn fixed quickly. End-to-end workflows validated successfully.",
+      "metadata": {
+        "source": "jira",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-04T13:15:00-07:00",
+        "tags": ["testing", "collaboration", "integration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Custom chart components for analytics dashboard finalized. Arlo built reusable D3 wrappers and Pierce added interactive tooltips. Performance excellent even with large datasets.",
+      "metadata": {
+        "source": "slack",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-04T14:30:00-07:00",
+        "tags": ["frontend", "collaboration", "visualization"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backup and disaster recovery procedures tested. Canaan coordinated the exercise and all systems recovered within target timeframes. Documentation updated with lessons learned.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-04T15:45:00-07:00",
+        "tags": ["backend", "leadership", "reliability"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Monitoring and alerting for AI models configured. Pearl set up dashboards tracking accuracy drift and Salem implemented automated retraining triggers. Proactive system health management in place.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-04T16:30:00-07:00",
+        "tags": ["machine-learning", "leadership", "monitoring"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard user acceptance testing scheduled. Bellamy prepared test scenarios and Declan set up demo environment. Stakeholder presentation tomorrow - everything looks great.",
+      "metadata": {
+        "source": "jira",
+        "user": "Easton O'Donnell",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-04T17:15:00-07:00",
+        "tags": ["testing", "collaboration", "compliance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Weekly all-hands meeting: Celebrated performance optimization wins, cloud migration progress at 65%, AI moderation launching Friday, analytics platform beta next week. Team morale excellent - proud of everyone's contributions.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-04T18:00:00-07:00",
+        "tags": ["leadership", "collaboration", "success"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Error boundary implementation across all routes complete. Kaia handled the error states UI and Addilynn integrated logging. Better user experience and easier debugging for production issues.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-05T08:15:00-07:00",
+        "tags": ["frontend", "collaboration", "reliability"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "API gateway configuration for cloud infrastructure complete. Moises implemented request routing and Zahir set up SSL certificates. All security headers and CORS policies properly configured.",
+      "metadata": {
+        "source": "email",
+        "user": "Adelynn Patton",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-05T09:30:00-07:00",
+        "tags": ["backend", "collaboration", "security"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Content moderation model deployed to production! Initial metrics excellent - 94.2% accuracy, 85ms average latency. Langston and I monitoring closely for first 24 hours. Salem has rollback procedures ready if needed.",
+      "metadata": {
+        "source": "slack",
+        "user": "Baylor Meadows",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-05T10:45:00-07:00",
+        "tags": ["machine-learning", "collaboration", "deployment"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Regression test suite for analytics platform passing. Kaylee added 47 new test cases this week. Louie automated the reporting - we now get detailed pass/fail breakdowns in Slack after each run.",
+      "metadata": {
+        "source": "jira",
+        "user": "Bellamy Jenkins",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-05T12:00:00-07:00",
+        "tags": ["testing", "collaboration", "automation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Date range picker component finished. Iris designed the UX and Arlo implemented the calendar logic. Supports presets like last 7 days, last month, custom ranges. Ready for integration across dashboards.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-05T13:30:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Data retention policies implemented. Genevieve built the archival system and Canaan scheduled automated cleanup jobs. Compliant with GDPR and internal data governance requirements.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-05T14:45:00-07:00",
+        "tags": ["backend", "leadership", "compliance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model versioning and experiment tracking system operational. Sawyer integrated MLflow and Pearl documented the workflow. Easy to compare model performance across training runs now.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-05T15:30:00-07:00",
+        "tags": ["machine-learning", "leadership", "tooling"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Security penetration testing results positive. Declan and Easton found only low-severity findings. All recommendations implemented within 24 hours. System hardening successful.",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-05T16:15:00-07:00",
+        "tags": ["security", "quality", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "collaborates_with", "target": "Easton O'Donnell"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Professional development budget allocations finalized. Each team member gets $2000 for courses, conferences, or certifications. Managers: please discuss career development goals with your teams in next 1-on-1s.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-05T17:00:00-07:00",
+        "tags": ["hr", "leadership", "development"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Code splitting and lazy loading implemented. Addilynn configured route-based splitting and Kaia optimized imports. Initial page load reduced by 40%. Mobile users will especially benefit.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "performance_optimization",
+        "timestamp": "2025-11-06T08:00:00-07:00",
+        "tags": ["frontend", "leadership", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "works_on", "target": "performance_optimization"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Service mesh implementation for microservices complete. Zahir configured Istio and Moises set up observability. Traffic management, circuit breakers, and distributed tracing all operational.",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-06T09:30:00-07:00",
+        "tags": ["backend", "collaboration", "architecture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "First 24 hours of AI moderation in production successful. Processed 2.3M items with 94.5% accuracy. False positive rate at 1.3% - better than target! Langston documenting performance metrics.",
+      "metadata": {
+        "source": "slack",
+        "user": "Salem Todd",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-06T10:45:00-07:00",
+        "tags": ["machine-learning", "collaboration", "success"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "User acceptance testing for analytics platform exceeding expectations. Kaylee collected feedback from 15 beta users - overwhelmingly positive. Only minor UI tweaks requested.",
+      "metadata": {
+        "source": "jira",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-06T12:00:00-07:00",
+        "tags": ["testing", "collaboration", "feedback"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Notification system for analytics alerts implemented. Arlo built the UI components and Pierce integrated with backend webhooks. Users can configure custom thresholds and delivery preferences.",
+      "metadata": {
+        "source": "slack",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-06T13:30:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Database query optimization completed. Canaan rewrote slow queries and Adelynn added strategic indexes. Dashboard load times improved from 8 seconds to under 2 seconds.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-06T14:45:00-07:00",
+        "tags": ["backend", "leadership", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Active learning pipeline for model improvement ready. Pearl implemented uncertainty sampling and Baylor integrated human-in-the-loop feedback. Continuous model improvement from production data.",
+      "metadata": {
+        "source": "slack",
+        "user": "Sawyer Ponce",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-06T15:30:00-07:00",
+        "tags": ["machine-learning", "collaboration", "innovation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cross-browser compatibility testing complete. Declan validated on Chrome, Firefox, Safari, and Edge. Bellamy tested mobile browsers. All functionality working correctly across platforms.",
+      "metadata": {
+        "source": "jira",
+        "user": "Easton O'Donnell",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-06T16:15:00-07:00",
+        "tags": ["testing", "collaboration", "compatibility"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Declan Underwood"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Outstanding week! Cloud migration 75% complete, AI moderation performing beyond expectations, analytics platform ready for public beta Monday. Compliance dashboard approved by stakeholders. Team collaboration exemplary.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-06T17:00:00-07:00",
+        "tags": ["leadership", "success", "collaboration"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Progressive web app capabilities added. Kaia implemented service workers and Addilynn configured offline functionality. Users can now access key features without internet connection.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-07T08:30:00-07:00",
+        "tags": ["frontend", "collaboration", "feature"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Final cloud migration checklist review. Moises verified all environment variables, Zahir confirmed secrets management, Genevieve validated monitoring. Production cutover scheduled for Nov 15.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-07T09:45:00-07:00",
+        "tags": ["backend", "leadership", "planning"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Model explainability improvements deployed. Langston added SHAP values visualization and Salem documented interpretation guidelines. Users can now understand why content was flagged.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-07T11:00:00-07:00",
+        "tags": ["machine-learning", "leadership", "transparency"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Analytics platform public beta launching Monday! Kaylee finished final smoke tests and Louie prepared monitoring dashboards. Release notes written, support documentation complete. Ready for users!",
+      "metadata": {
+        "source": "jira",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-07T13:00:00-07:00",
+        "tags": ["testing", "leadership", "launch"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Celebrated team achievements at Friday social! Recognized Canaan and Moises for performance optimization, Sawyer's team for AI moderation launch, Addilynn and Kaia for frontend excellence. Great week everyone!",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-07T17:00:00-07:00",
+        "tags": ["leadership", "culture", "success"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    }
+  ]
+}

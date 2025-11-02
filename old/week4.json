@@ -1,0 +1,1023 @@
+{
+  "organization": {
+    "name": "NexTech Innovations",
+    "total_members": 26,
+    "date_range": "November 22-28, 2025",
+    "week_summary": "Week 4 deteriorated into HR investigations, formal complaints, targeted blame, and potential terminations. Thanksgiving week became the company's most toxic period with several employees under performance review."
+  },
+  "week_4_entries": [
+    {
+      "content": "Compliance dashboard deployed successfully! All validation steps passed. Monitoring shows perfect stability. Finally a clean deployment after last week's disaster. Team can breathe easier.",
+      "metadata": {
+        "source": "slack",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-22T09:00:00-07:00",
+        "tags": ["success", "deployment", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Formal HR complaint filed against Canaan Hunt. Adelynn submitted written complaint citing condescending behavior, dismissive comments during code reviews, and creating hostile work environment. Investigation opened.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-22T10:30:00-07:00",
+        "tags": ["hr", "complaint", "investigation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "What?! Adelynn's complaint is completely blindsiding me. I spent hours pair programming to help her improve. If giving technical feedback is 'hostile' then we can't maintain code quality standards.",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-22T11:00:00-07:00",
+        "tags": ["hr", "defensive", "complaint"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Moises also came forward - corroborates Adelynn's complaint. Says Canaan has pattern of belittling junior developers and taking credit for collaborative work. Investigation expanded. This is serious.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-22T13:00:00-07:00",
+        "tags": ["hr", "complaint", "investigation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Counter-complaint filed by Canaan against Adelynn - claims she refused to follow technical guidance, submitted substandard code repeatedly, and is using HR complaint to deflect from performance issues.",
+      "metadata": {
+        "source": "jira",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-22T14:30:00-07:00",
+        "tags": ["hr", "complaint", "conflict"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backend team completely fractured. Genevieve staying neutral but uncomfortable. Zahir siding with Canaan. Moises supporting Adelynn. Can't get any work done with this tension. Emergency meeting needed.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-22T15:00:00-07:00",
+        "tags": ["conflict", "leadership", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Separate HR complaint filed against Zahir Holt. Bellamy from QA claims he made inappropriate comments about her appearance during last sprint review. Multiple witnesses confirm. Investigating immediately.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-22T16:00:00-07:00",
+        "tags": ["hr", "complaint", "serious"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Zahir Holt"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Witnesses confirm Zahir's comment. Kaylee and Louie both heard it and felt uncomfortable but didn't know how to address it. Belle was present too. This is clear policy violation.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-22T17:00:00-07:00",
+        "tags": ["hr", "investigation", "serious"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This is spiraling out of control. Two major HR investigations before Thanksgiving. Backend team dysfunction. Need external HR consultant. This is beyond our internal capacity to handle.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-22T18:00:00-07:00",
+        "tags": ["crisis", "hr", "leadership"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Zahir placed on immediate administrative leave pending investigation. HR policy clear on harassment. He's denying everything but witnesses are consistent. Legal counsel engaged.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-23T08:00:00-07:00",
+        "tags": ["hr", "serious", "action"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Canaan and Adelynn separated - working on different projects, no direct interaction required. Investigating both complaints thoroughly. External HR consultant starting interviews today.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-23T09:00:00-07:00",
+        "tags": ["hr", "investigation", "action"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Frontend team gossip about backend drama affecting morale. Pierce and Kaia asking lots of questions. Trying to keep teams focused but everyone knows what's happening. Toxic atmosphere spreading.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-23T10:30:00-07:00",
+        "tags": ["morale", "leadership", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "HR consultant interviewed me about Canaan. I was honest - he's technically brilliant but communication style can be harsh. Saw him reduce Adelynn to tears during code review once. Dismissed it as 'technical standards.'",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-23T11:00:00-07:00",
+        "tags": ["hr", "testimony", "investigation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Complaint filed by Salem Todd against Hudson Tang. Claims Hudson showed favoritism toward Sawyer, excluded Salem from important meetings, and took credit for Salem's model improvements. Seeking transfer to different team.",
+      "metadata": {
+        "source": "jira",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-23T13:00:00-07:00",
+        "tags": ["hr", "complaint", "management"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "collaborates_with", "target": "Hudson Tang"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This is absurd. Salem has been underperforming for weeks. Sawyer is senior and naturally involved in more decisions. This feels like retaliation for performance feedback I gave Salem last month.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-23T13:30:00-07:00",
+        "tags": ["hr", "defensive", "complaint"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Three HR investigations now active. Zahir's case most serious - likely termination. Canaan/Adelynn complex - both have valid points. Salem/Hudson seems performance-driven. Company paralyzed by HR issues.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-23T14:00:00-07:00",
+        "tags": ["crisis", "hr", "leadership"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Belle Hines filed complaint against Dallas Adams for not properly supervising Zahir despite previous concerning behavior. Claims Dallas ignored early warning signs of Zahir's inappropriate conduct.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-23T15:00:00-07:00",
+        "tags": ["hr", "complaint", "management"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Belle's complaint is unfair. Zahir never exhibited concerning behavior before last week. I can't monitor every interaction. This feels like Belle trying to shift blame for QA team not catching issues earlier.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-23T15:30:00-07:00",
+        "tags": ["hr", "defensive", "complaint"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Interviewed 8 team members today. Pattern emerging: Canaan technically competent but consistently demeaning to junior staff. Multiple people describe 'walking on eggshells.' Recommend formal discipline minimum.",
+      "metadata": {
+        "source": "email",
+        "user": "External HR Consultant",
+        "role": "Consultant",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-23T17:00:00-07:00",
+        "tags": ["hr", "investigation", "findings"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI team interviews reveal complex dynamics. Sawyer and Langston confirm Hudson gives them more autonomy. Salem, Pearl, and Baylor feel excluded. Hudson's management style creating inner/outer circles.",
+      "metadata": {
+        "source": "slack",
+        "user": "External HR Consultant",
+        "role": "Consultant",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-23T18:00:00-07:00",
+        "tags": ["hr", "investigation", "findings"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Hudson Tang"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Thanksgiving week is nightmare. Can't focus on work. Everyone anxious about investigations. Productivity crashed. Several people asking if they should look for other jobs. Company culture destroyed.",
+      "metadata": {
+        "source": "slack",
+        "user": "Addilynn Floyd",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Richard Galvan",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-24T09:00:00-07:00",
+        "tags": ["morale", "culture", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Zahir investigation concluded. Evidence overwhelming - termination effective immediately for policy violation. Legal reviewing severance. Setting example that harassment won't be tolerated.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-24T10:00:00-07:00",
+        "tags": ["hr", "termination", "serious"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Zahir Holt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Canaan Hunt placed on Performance Improvement Plan (PIP). Must complete management training, weekly check-ins with Dallas, behavioral expectations documented. 90 days to improve or termination.",
+      "metadata": {
+        "source": "jira",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-24T11:00:00-07:00",
+        "tags": ["hr", "pip", "action"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Hudson Tang receiving formal warning for favoritism and inequitable team management. Required to attend inclusive leadership training. Must provide equal opportunities to all team members. Under close monitoring.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-24T13:00:00-07:00",
+        "tags": ["hr", "warning", "management"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Dallas Adams complaint dismissed - insufficient evidence of negligence. However, receiving coaching on early intervention and documentation requirements. Need better manager oversight systems.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-24T14:00:00-07:00",
+        "tags": ["hr", "resolution", "management"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Adelynn's complaint substantiated. Canaan's behavior violated professional conduct standards. She'll receive apology and counseling support. Assured no retaliation. Considering transfer to different team.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-24T15:00:00-07:00",
+        "tags": ["hr", "resolution", "support"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This PIP is humiliating. I've been top performer for years. One complaint and suddenly I'm the problem. Feel like I'm being made scapegoat for all backend team issues. Considering resignation.",
+      "metadata": {
+        "source": "slack",
+        "user": "Canaan Hunt",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-24T16:00:00-07:00",
+        "tags": ["hr", "reaction", "morale"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Warning feels like slap on wrist for creating toxic team environment. Salem requesting transfer. Pearl and Baylor uncomfortable. Hudson getting light consequences compared to others. Not fair.",
+      "metadata": {
+        "source": "email",
+        "user": "Salem Todd",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-24T17:00:00-07:00",
+        "tags": ["hr", "reaction", "dissatisfaction"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team meeting to address outcomes. Zahir terminated, Canaan on PIP, Hudson warned. Clear message: behavior matters as much as technical skills. Zero tolerance for harassment. Rebuilding culture starts now.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-24T18:00:00-07:00",
+        "tags": ["leadership", "hr", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Backend team down to 4 people with Zahir gone and Canaan restricted. Cloud migration at risk. Analytics platform maintenance suffering. Need emergency hiring but reputation damaged. This is disaster.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-25T09:00:00-07:00",
+        "tags": ["crisis", "workload", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Moises also considering leaving. Says company culture is toxic and he doesn't want to be associated with it. That would leave BE team with 3 people. Catastrophic talent drain happening.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-25T10:00:00-07:00",
+        "tags": ["crisis", "retention", "morale"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Pierce and Kaia expressing concern about working at company with such drama. Several FE team members updating LinkedIn profiles. Talent flight risk across multiple teams now.",
+      "metadata": {
+        "source": "slack",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-25T11:00:00-07:00",
+        "tags": ["retention", "morale", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Staying because I believe in the mission but many teammates ready to leave. Zahir's termination necessary but losing Canaan's expertise will hurt. Salem transfer means AI team rebuilding too. Rough times.",
+      "metadata": {
+        "source": "email",
+        "user": "Genevieve Blackburn",
+        "role": "Developer",
+        "team": "BE",
+        "manager": "Dallas Adams",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-25T13:00:00-07:00",
+        "tags": ["morale", "reflection", "retention"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "QA team morale better after Zahir situation resolved. Bellamy appreciated swift action. Team feels supported. However, concerned about company stability overall. Belle under stress managing all this.",
+      "metadata": {
+        "source": "slack",
+        "user": "Louie Patterson",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-25T14:00:00-07:00",
+        "tags": ["morale", "reflection", "concern"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Retention bonuses approved for key personnel. Genevieve, Moises, Adelynn, Salem, Kaia, Pierce critical to projects. Can't afford more losses. Also accelerating hiring for 3 backend positions immediately.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-25T15:00:00-07:00",
+        "tags": ["retention", "leadership", "decision"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"},
+        {"type": "collaborates_with", "target": "Dallas Adams"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Mandatory culture training scheduled for December. All staff must attend workshops on professional conduct, inclusive management, conflict resolution. External facilitator hired. Non-negotiable.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-25T16:00:00-07:00",
+        "tags": ["hr", "training", "culture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Salem transfer to QA team approved. Will work on automation framework - good fit for his skills. Hudson and Salem agreed this is best for everyone. Fresh start needed.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-25T17:00:00-07:00",
+        "tags": ["hr", "transfer", "resolution"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Canaan submitted resignation effective end of year. Won't complete PIP. Says damage to reputation irreparable and doesn't trust management. Another critical loss for backend team.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-26T09:00:00-07:00",
+        "tags": ["resignation", "crisis", "loss"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This is worst case scenario. Zahir terminated, Canaan resigning, Salem transferred, Moises wavering. Lost 2 backend developers and 1 AI developer in one week. Projects will miss deadlines.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-26T10:00:00-07:00",
+        "tags": ["crisis", "leadership", "impact"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Emergency planning session. Cloud migration pushed to Q1 2026. Analytics platform in maintenance mode. AI projects deprioritized except core moderation. Focusing on stability over growth.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-26T11:00:00-07:00",
+        "tags": ["planning", "crisis", "leadership"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Genevieve promoted to Senior Backend Developer and interim tech lead. Retention bonus doubled. She's our most stable BE team member. Need her to hold things together during rebuilding.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-26T13:00:00-07:00",
+        "tags": ["promotion", "retention", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Adelynn also promoted to Mid-level Developer with raise. Recognizing her courage in coming forward and commitment despite difficulty. Wants to stay and help rebuild team culture.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-26T14:00:00-07:00",
+        "tags": ["promotion", "retention", "support"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Moises decided to stay after long conversation. Committed to helping rebuild. Appreciated transparency about changes and retention package. One bright spot in terrible week.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-26T15:00:00-07:00",
+        "tags": ["retention", "success", "morale"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI team restructuring. Sawyer and Langston taking more leadership. Pearl and Baylor getting expanded roles. Hudson required to mentor all team members equally. Building more collaborative dynamic.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-26T16:00:00-07:00",
+        "tags": ["restructuring", "leadership", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "QA team welcoming Salem. Louie and Kaylee helping with onboarding to automation work. Belle creating psychologically safe environment. Fresh perspective appreciated after traumatic month.",
+      "metadata": {
+        "source": "slack",
+        "user": "Easton O'Donnell",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-11-26T17:00:00-07:00",
+        "tags": ["team", "support", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "collaborates_with", "target": "Louie Patterson"},
+        {"type": "collaborates_with", "target": "Kaylee Reed"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Frontend team mostly insulated from drama but watching carefully. Richard doing good job maintaining focus. Kaia, Pierce, Addilynn, Iris all committed. Arlo returning from leave next week - hoping for better environment.",
+      "metadata": {
+        "source": "email",
+        "user": "Richard Galvan",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-27T09:00:00-07:00",
+        "tags": ["morale", "leadership", "stability"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Addilynn Floyd"},
+        {"type": "collaborates_with", "target": "Iris Donaldson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Hiring blitz starting. 3 backend positions, 1 AI researcher, 1 QA automation engineer posted. Competitive salaries, emphasizing improved culture. Rebuilding team from stronger foundation.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-27T10:00:00-07:00",
+        "tags": ["hiring", "growth", "recovery"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Transparent communication to remaining team. Acknowledged failures in culture, management oversight, early intervention. Committed to doing better. Several people appreciated honesty.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-27T11:00:00-07:00",
+        "tags": ["leadership", "transparency", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Knowledge transfer sessions with Canaan before departure. He's being professional despite bitterness. Genevieve and Moises documenting everything. Minimizing disruption from his exit.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-27T13:00:00-07:00",
+        "tags": ["transition", "knowledge-transfer", "professional"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Canaan Hunt"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration timeline revised to February 2026. Consultant understanding about team changes. Genevieve proving excellent technical leader. Moises and Adelynn stepping up. Can make this work.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-27T14:00:00-07:00",
+        "tags": ["planning", "recovery", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Analytics platform stable and users satisfied. Beta program continuing successfully despite backend turmoil. Frontend carrying extra load but managing well. Some progress amid chaos.",
+      "metadata": {
+        "source": "slack",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-11-27T15:00:00-07:00",
+        "tags": ["success", "stability", "quality"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI moderation performance excellent. System handling increased load reliably. Sawyer, Langston, Pearl, Baylor working cohesively. Hudson's management improving with awareness. Positive trajectory here.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-11-27T16:00:00-07:00",
+        "tags": ["success", "machine-learning", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Week 4 summary: Darkest period in company history. Two departures (termination + resignation), one transfer, multiple investigations, culture crisis. But also: accountability, consequences, commitment to change. Painful but necessary reset.",
+      "metadata": {
+        "source": "meeting",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-28T17:00:00-07:00",
+        "tags": ["leadership", "reflection", "crisis"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Thanksgiving gratitude despite chaos: Grateful for people who stayed, for courage to address problems, for second chances to build better culture. Next month about rebuilding trust and moving forward.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-11-28T18:00:00-07:00",
+        "tags": ["leadership", "reflection", "hope"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+{
+  "organization": {
+    "name": "NexTech Innovations",
+    "total_members": 24,
+    "date_range": "December 6-12, 2025",
+    "week_summary": "Week 6 brought unexpected personal revelations as multiple employees finalized divorces to be with workplace partners. What started as policy violations transformed into legitimate relationships, creating complex workplace dynamics mixing personal happiness with professional complications."
+  },
+  "week_6_entries": [
+    {
+      "content": "Richard announced personal news in 1-on-1: his divorce finalized last week. Says relationship with Kaia is now his official partnership and they're planning future together. Complex emotions about this.",
+      "metadata": {
+        "source": "email",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-06T09:00:00-07:00",
+        "tags": ["personal", "relationship", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia also shared that Richard's divorce is finalized. She's relieved - says affair guilt was crushing her. They're legitimately together now, planning to move in together. She seems genuinely happy despite career setback.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-06T10:00:00-07:00",
+        "tags": ["personal", "relationship", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "This is uncomfortable territory. Richard left his marriage for Kaia. Company policies dealt with workplace violations, but can't dictate personal lives. They're both adults. Still feels messy.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-06T11:00:00-07:00",
+        "tags": ["leadership", "personal", "complexity"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Sawyer and Pearl also announced they're officially together after their divorces finalized this month. Been separated from spouses since summer. Workplace relationship is now their primary partnership.",
+      "metadata": {
+        "source": "slack",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-06T13:00:00-07:00",
+        "tags": ["personal", "relationship", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "HR perspective: None of these relationships were traditional 'affairs' in destructive sense. All were in failing marriages, separations preceded workplace relationships becoming serious. Timing just unfortunate.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-06T14:00:00-07:00",
+        "tags": ["hr", "perspective", "context"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team reactions mixed. Some people happy for the couples finding love. Others uncomfortable with 'home-wrecker' narrative. Trying to focus on work not personal lives, but it's everywhere.",
+      "metadata": {
+        "source": "slack",
+        "user": "Addilynn Floyd",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Pierce Acosta",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-06T15:00:00-07:00",
+        "tags": ["morale", "reaction", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Pierce Acosta"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Bellamy and Declan announced engagement! They've been together properly disclosed for 8 months. Planning summer wedding. Invited whole QA team. Finally some uncomplicated good news about workplace relationships!",
+      "metadata": {
+        "source": "email",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-06T16:00:00-07:00",
+        "tags": ["celebration", "relationship", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Bellamy Jenkins"},
+        {"type": "collaborates_with", "target": "Declan Underwood"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard seems lighter, happier than I've seen him in months. Yes, he lost management role, but says relationship with Kaia worth it. They're planning holiday together. Personal happiness evident.",
+      "metadata": {
+        "source": "slack",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Pierce Acosta",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-06T17:00:00-07:00",
+        "tags": ["observation", "personal", "positive"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia thriving on AI team. Baylor says her ML skills are excellent. Away from FE team drama and Richard's shadow, she's proving herself independently. Transfer was best thing for her career.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-06T18:00:00-07:00",
+        "tags": ["success", "career", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Company holiday party planning awkward. Richard and Kaia will attend together. Sawyer and Pearl as couple. Do we acknowledge their relationships? Pretend nothing happened? HR navigating carefully.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-07T09:00:00-07:00",
+        "tags": ["event", "planning", "complexity"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Decided to embrace reality: Yes, couples can attend holiday party together. We dealt with policy violations, but their personal happiness isn't our business. Moving forward with acceptance not judgment.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-07T10:00:00-07:00",
+        "tags": ["leadership", "decision", "culture"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Productivity improving slightly. Drama settling as people accept new normal. Richard and Kaia happy, Sawyer and Pearl stable, Bellamy and Declan engaged. Life goes on.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-07T11:00:00-07:00",
+        "tags": ["productivity", "recovery", "observation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Arlo surprisingly supportive of Richard. Says 'everyone deserves happiness' and 'workplace shouldn't control personal lives.' Mature perspective from someone who's struggled himself.",
+      "metadata": {
+        "source": "email",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-07T13:00:00-07:00",
+        "tags": ["support", "team", "maturity"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration back on track. Genevieve leading effectively, Moises focused, Adelynn contributing. Backend team unaffected by relationship drama. Their professionalism continues to impress.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-07T14:00:00-07:00",
+        "tags": ["progress", "success", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "collaborates_with", "target": "Moises Estrada"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI team dynamics improved. Kaia fitting in well, Sawyer and Pearl professional at work but visibly happy. Langston and Baylor supportive. Hudson managing team equity better after warning.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-07T15:00:00-07:00",
+        "tags": ["team", "improvement", "leadership"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard's individual contributor work quality excellent. Without management stress, he's coding more, contributing technical insights. Demotion might have been career reset he needed.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-07T16:00:00-07:00",
+        "tags": ["performance", "positive", "observation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Younger team members more accepting of workplace relationships. Older team members more judgmental. Generational divide in how we view work-life boundaries and relationships.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-07T17:00:00-07:00",
+        "tags": ["observation", "culture", "generational"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Hired 2 new backend developers starting January. Both know about company's 'interesting year' from interviews but excited about opportunity. Fresh perspectives will help culture reset.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-08T09:00:00-07:00",
+        "tags": ["hiring", "growth", "recovery"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Analytics platform hit 1000 active users milestone! Despite all internal drama, product successful. Users love it. Team deserves credit for maintaining quality through chaos.",
+      "metadata": {
+        "source": "email",
+        "user": "Kaylee Reed",
+        "role": "Developer",
+        "team": "QA",
+        "manager": "Belle Hines",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-08T10:00:00-07:00",
+        "tags": ["success", "milestone", "customer"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Belle Hines"},
+        {"type": "works_on", "target": "user_analytics_platform"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Team lunch celebrating analytics milestone. Richard and Kaia sat together naturally. Nobody made it weird. Sawyer and Pearl joined conversations normally. Progress toward normalcy.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-08T13:00:00-07:00",
+        "tags": ["team", "celebration", "normalcy"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Richard Galvan"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Compliance dashboard customer satisfaction at 96%. Belle's team excellence continues. Salem integrated fully, contributing to automation improvements. One team consistently drama-free.",
+      "metadata": {
+        "source": "email",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-08T14:00:00-07:00",
+        "tags": ["success", "quality", "customer"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Salem Todd"},
+        {"type": "works_on", "target": "compliance_dashboard"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI moderation processed 10 million items with 94.9% accuracy this week. Sawyer, Pearl, Langston, Baylor, and Kaia all contributing. Technical excellence maintained through personal changes.",
+      "metadata": {
+        "source": "slack",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-08T15:00:00-07:00",
+        "tags": ["success", "machine-learning", "performance"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "works_on", "target": "ai_content_moderation"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Holiday party planning finalized. Formal plus-ones invited, couples welcome. No pretending, no judgment. Treating everyone as adults. Bellamy and Declan excited to celebrate engagement with team.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-08T16:00:00-07:00",
+        "tags": ["event", "culture", "inclusive"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Kaia told me privately that leaving FE team was best career move. She's learning ML, working with great team, and relationship with Richard stronger without work complications. Silver lining.",
+      "metadata": {
+        "source": "slack",
+        "user": "Baylor Meadows",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-08T17:00:00-07:00",
+        "tags": ["personal", "career", "positive"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Kaia Ray"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Board update: Productivity recovering (up 15% from low), three successful product launches, new hires starting, culture initiatives underway. Board cautiously optimistic about turnaround.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-09T09:00:00-07:00",
+        "tags": ["board", "recovery", "leadership"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Genevieve asked about dating policies given recent events. Assured her: relationships fine if disclosed, no power dynamics, and professional at work. She seemed relieved by clarity.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-09T10:00:00-07:00",
+        "tags": ["policy", "clarity", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Pierce growing into management role. Initially reluctant but showing natural leadership. Team respects him. Considering making role permanent after 3-month trial period.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-09T11:00:00-07:00",
+        "tags": ["leadership", "promotion", "success"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Louie apologized to team for anonymous reporting approach. Says he'd handle differently now - direct conversation before HR escalation. Team appreciated accountability. Healing happening.",
+      "metadata": {
+        "source": "slack",
+        "user": "Belle Hines",
+        "role": "Manager",
+        "team": "QA",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-09T13:00:00-07:00",
+        "tags": ["accountability", "healing", "team"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Louie Patterson"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Richard contributed excellent architecture proposal for Q1 project. Pierce approved implementation. Richard's technical skills always strong - now without management baggage, they're shining through.",
+      "metadata": {
+        "source": "email",
+        "user": "Iris Donaldson",
+        "role": "Developer",
+        "team": "FE",
+        "manager": "Pierce Acosta",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-09T14:00:00-07:00",
+        "tags": ["technical", "success", "contribution"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Richard Galvan"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Sawyer and Pearl openly discussing moving in together after holidays. Team supportive, making apartment recommendations. Normalcy feels good after months of secrecy and scandal.",
+      "metadata": {
+        "source": "slack",
+        "user": "Langston Conley",
+        "role": "Developer",
+        "team": "AI",
+        "manager": "Hudson Tang",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-09T15:00:00-07:00",
+        "tags": ["personal", "team", "support"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Cloud migration 75% complete. Consultant impressed with progress despite team changes. Genevieve's leadership key. On track for February completion as revised.",
+      "metadata": {
+        "source": "email",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-09T16:00:00-07:00",
+        "tags": ["progress", "success", "milestone"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Genevieve Blackburn"},
+        {"type": "works_on", "target": "cloud_migration_initiative"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Holiday party Friday night. Nervous but optimistic. First social event since all the drama. Opportunity to celebrate as team, acknowledge we're all human, and move forward together.",
+      "metadata": {
+        "source": "slack",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-09T17:00:00-07:00",
+        "tags": ["event", "team", "anticipation"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Organizational psychologist starting sessions in January. Early registrations high - team wants support. Investing in mental health and communication skills. Long-term culture building.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-10T09:00:00-07:00",
+        "tags": ["culture", "support", "investment"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Arlo thriving in documentation role. Less pressure, using writing skills, contributing valuable knowledge base. Sometimes career 'setback' leads to better fit. He seems content.",
+      "metadata": {
+        "source": "slack",
+        "user": "Pierce Acosta",
+        "role": "Manager",
+        "team": "FE",
+        "manager": "Valentina Bradley",
+        "project": "user_analytics_platform",
+        "timestamp": "2025-12-10T10:00:00-07:00",
+        "tags": ["success", "career", "wellbeing"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Arlo Hayes"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Year-end performance reviews scheduled. Focusing on growth and recovery, not dwelling on failures. Everyone gets fresh start in 2026. New year, new culture, new opportunities.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-10T11:00:00-07:00",
+        "tags": ["performance", "leadership", "future"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Adelynn's growth impressive. From junior developer criticized for code quality to solid mid-level contributor. Her courage addressing Canaan's behavior set positive precedent for speaking up.",
+      "metadata": {
+        "source": "slack",
+        "user": "Dallas Adams",
+        "role": "Manager",
+        "team": "BE",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-10T13:00:00-07:00",
+        "tags": ["growth", "success", "recognition"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Adelynn Patton"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "AI team collaboration excellence. Kaia brings fresh ML perspective, Sawyer and Pearl technically strong, Langston and Baylor solid. Hudson learned from mistakes. Team functioning at high level.",
+      "metadata": {
+        "source": "email",
+        "user": "Hudson Tang",
+        "role": "Manager",
+        "team": "AI",
+        "manager": "Valentina Bradley",
+        "project": "ai_content_moderation",
+        "timestamp": "2025-12-10T14:00:00-07:00",
+        "tags": ["team", "success", "collaboration"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"},
+        {"type": "collaborates_with", "target": "Kaia Ray"},
+        {"type": "collaborates_with", "target": "Sawyer Ponce"},
+        {"type": "collaborates_with", "target": "Pearl Kerr"},
+        {"type": "collaborates_with", "target": "Langston Conley"},
+        {"type": "collaborates_with", "target": "Baylor Meadows"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "QA team most stable through entire crisis. Belle's steady leadership, Salem's successful integration, Bellamy and Declan's engagement joy, team professionalism - they're model for others.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-10T15:00:00-07:00",
+        "tags": ["recognition", "leadership", "success"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Holiday party huge success! Everyone relaxed, laughing, celebrating. Richard and Kaia comfortable together, Sawyer and Pearl dancing, Bellamy and Declan announcing wedding plans. Team feeling like family again.",
+      "metadata": {
+        "source": "email",
+        "user": "Uriel Haley",
+        "role": "Manager",
+        "team": "HR",
+        "manager": "Valentina Bradley",
+        "project": "compliance_dashboard",
+        "timestamp": "2025-12-10T22:00:00-07:00",
+        "tags": ["celebration", "team", "culture"]
+      },
+      "relations": [
+        {"type": "reports_to", "target": "Valentina Bradley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Speech at party: Acknowledged brutal year, celebrated resilience, honored personal happiness alongside professional growth. Team applauded. Felt like we finally turned corner.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-10T23:00:00-07:00",
+        "tags": ["leadership", "celebration", "turning-point"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"},
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Week 6 reflection: Relationships that caused scandal now normalized. Divorces finalized, new partnerships official, team accepting reality. Sometimes 'violations' are just life's complexity. People deserve happiness.",
+      "metadata": {
+        "source": "email",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-12T17:00:00-07:00",
+        "tags": ["reflection", "leadership", "acceptance"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Uriel Haley"}
+      ],
+      "containerTag": "org_performance_memory"
+    },
+    {
+      "content": "Looking ahead to 2026: New hires starting, projects on track, culture healing, team stronger from adversity. Survived terminations, resignations, investigations, scandals. We're battle-tested and ready.",
+      "metadata": {
+        "source": "slack",
+        "user": "Valentina Bradley",
+        "role": "CEO",
+        "team": "Executive",
+        "manager": "Valentina Bradley",
+        "project": "cloud_migration_initiative",
+        "timestamp": "2025-12-12T18:00:00-07:00",
+        "tags": ["leadership", "future", "optimism"]
+      },
+      "relations": [
+        {"type": "collaborates_with", "target": "Pierce Acosta"},
+        {"type": "collaborates_with", "target": "Dallas Adams"},
+        {"type": "collaborates_with", "target": "Hudson Tang"},
+        {"type": "collaborates_with", "target": "Belle Hines"}
+      ],
+      "containerTag": "org_performance_memory"
+    }
+  ]
+}
